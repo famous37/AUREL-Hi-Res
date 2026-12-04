@@ -14,6 +14,10 @@
 
 > **Independent client.** AUREL is not affiliated with or endorsed by Qobuz. Catalogue, personal library and streaming access depend on the user's own valid subscription, session, permitted integration and the provider's current authorization policies. Server-side restrictions cannot be resolved by changing the app alone.
 
+**Українською:** незалежний музичний плеєр для Android, орієнтований на lossless та Hi-Res аудіо, пошук музики, персональну бібліотеку, чергу відтворення, синхронізовані тексти пісень і адаптивне оформлення за кольорами обкладинок. Підтримує імпорт та експорт метаданих бібліотеки у JSON, керування відтворенням і перевірку оновлень. Доступ до каталогу та стримінгу залежить від авторизованого облікового запису й дозволів постачальника. USB-аудіо залежить від пристрою; bit-perfect не гарантовано.
+
+[Відгуки / Feedback](https://github.com/famous37/AUREL-Hi-Res/issues)
+
 ## What's new in v1.2.3
 
 The player and library share a 24 × 24 icon set. Playback progress moves between Android updates, and large queues travel to the interface only when needed. Library playback follows the displayed sort order, and search results follow the latest query. [Full release notes in Ukrainian and English](docs/releases/v1.2.3.md)
